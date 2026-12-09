@@ -38,8 +38,6 @@ button {
   font: inherit;
 }
 
-/* HEADER */
-
 .header {
   min-height: 100vh;
   padding: 0 8%;
@@ -76,8 +74,6 @@ button {
 .nav-links a:hover {
   color: #789db9;
 }
-
-/* HERO */
 
 .hero {
   min-height: calc(100vh - 85px);
@@ -168,8 +164,6 @@ button {
   color: #a56f83;
 }
 
-/* GENERAL SECTION */
-
 .section {
   padding: 100px 8%;
 }
@@ -191,8 +185,6 @@ button {
   color: var(--muted);
   font-size: 0.95rem;
 }
-
-/* ABOUT */
 
 .about {
   background: #faf5f7;
@@ -286,8 +278,6 @@ button {
   font-style: italic;
 }
 
-/* PROJECTS */
-
 .projects {
   background: linear-gradient(180deg, #f3edf5 0%, #faf5f7 100%);
 }
@@ -368,8 +358,6 @@ button {
   line-height: 1.8;
 }
 
-/* FOOTER */
-
 .footer {
   padding: 30px 8%;
   display: flex;
@@ -380,8 +368,6 @@ button {
   color: #687784;
   font-size: 0.82rem;
 }
-
-/* RESPONSIVE */
 
 @media (max-width: 900px) {
   .project-grid {
